@@ -1,0 +1,67 @@
+#!/bin/bash
+cd /Users/niza/dietcal/backend/node_modules
+
+# Express dependencies
+curl -sL https://registry.npmjs.org/accepts/-/accepts-1.3.8.tgz | tar -xz && mv package accepts
+curl -sL https://registry.npmjs.org/array-flatten/-/array-flatten-1.1.1.tgz | tar -xz && mv package array-flatten
+curl -sL https://registry.npmjs.org/body-parser/-/body-parser-1.20.1.tgz | tar -xz && mv package body-parser
+curl -sL https://registry.npmjs.org/content-disposition/-/content-disposition-0.5.4.tgz | tar -xz && mv package content-disposition
+curl -sL https://registry.npmjs.org/content-type/-/content-type-1.0.5.tgz | tar -xz && mv package content-type
+curl -sL https://registry.npmjs.org/cookie/-/cookie-0.5.0.tgz | tar -xz && mv package cookie
+curl -sL https://registry.npmjs.org/cookie-signature/-/cookie-signature-1.0.6.tgz | tar -xz && mv package cookie-signature
+curl -sL https://registry.npmjs.org/debug/-/debug-2.6.9.tgz | tar -xz && mv package debug
+curl -sL https://registry.npmjs.org/depd/-/depd-2.0.0.tgz | tar -xz && mv package depd
+curl -sL https://registry.npmjs.org/destroy/-/destroy-1.2.0.tgz | tar -xz && mv package destroy
+curl -sL https://registry.npmjs.org/ee-first/-/ee-first-1.1.1.tgz | tar -xz && mv package ee-first
+curl -sL https://registry.npmjs.org/encodeurl/-/encodeurl-1.0.2.tgz | tar -xz && mv package encodeurl
+curl -sL https://registry.npmjs.org/escape-html/-/escape-html-1.0.3.tgz | tar -xz && mv package escape-html
+curl -sL https://registry.npmjs.org/etag/-/etag-1.8.1.tgz | tar -xz && mv package etag
+curl -sL https://registry.npmjs.org/finalhandler/-/finalhandler-1.2.0.tgz | tar -xz && mv package finalhandler
+curl -sL https://registry.npmjs.org/fresh/-/fresh-0.5.2.tgz | tar -xz && mv package fresh
+curl -sL https://registry.npmjs.org/http-errors/-/http-errors-2.0.0.tgz | tar -xz && mv package http-errors
+curl -sL https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.4.24.tgz | tar -xz && mv package iconv-lite
+curl -sL https://registry.npmjs.org/inherits/-/inherits-2.0.4.tgz | tar -xz && mv package inherits
+curl -sL https://registry.npmjs.org/ipaddr.js/-/ipaddr.js-1.9.1.tgz | tar -xz && mv package ipaddr.js
+curl -sL https://registry.npmjs.org/media-typer/-/media-typer-0.3.0.tgz | tar -xz && mv package media-typer
+curl -sL https://registry.npmjs.org/merge-descriptors/-/merge-descriptors-1.0.1.tgz | tar -xz && mv package merge-descriptors
+curl -sL https://registry.npmjs.org/methods/-/methods-1.1.2.tgz | tar -xz && mv package methods
+curl -sL https://registry.npmjs.org/mime/-/mime-1.6.0.tgz | tar -xz && mv package mime
+curl -sL https://registry.npmjs.org/mime-db/-/mime-db-1.52.0.tgz | tar -xz && mv package mime-db
+curl -sL https://registry.npmjs.org/mime-types/-/mime-types-2.1.35.tgz | tar -xz && mv package mime-types
+curl -sL https://registry.npmjs.org/ms/-/ms-2.0.0.tgz | tar -xz && mv package ms
+curl -sL https://registry.npmjs.org/negotiator/-/negotiator-0.6.3.tgz | tar -xz && mv package negotiator
+curl -sL https://registry.npmjs.org/on-finished/-/on-finished-2.4.1.tgz | tar -xz && mv package on-finished
+curl -sL https://registry.npmjs.org/parseurl/-/parseurl-1.3.3.tgz | tar -xz && mv package parseurl
+curl -sL https://registry.npmjs.org/path-to-regexp/-/path-to-regexp-0.1.7.tgz | tar -xz && mv package path-to-regexp
+curl -sL https://registry.npmjs.org/proxy-addr/-/proxy-addr-2.0.7.tgz | tar -xz && mv package proxy-addr
+curl -sL https://registry.npmjs.org/qs/-/qs-6.11.0.tgz | tar -xz && mv package qs
+curl -sL https://registry.npmjs.org/range-parser/-/range-parser-1.2.1.tgz | tar -xz && mv package range-parser
+curl -sL https://registry.npmjs.org/raw-body/-/raw-body-2.5.1.tgz | tar -xz && mv package raw-body
+curl -sL https://registry.npmjs.org/safe-buffer/-/safe-buffer-5.2.1.tgz | tar -xz && mv package safe-buffer
+curl -sL https://registry.npmjs.org/safer-buffer/-/safer-buffer-2.1.2.tgz | tar -xz && mv package safer-buffer
+curl -sL https://registry.npmjs.org/send/-/send-0.18.0.tgz | tar -xz && mv package send
+curl -sL https://registry.npmjs.org/serve-static/-/serve-static-1.15.0.tgz | tar -xz && mv package serve-static
+curl -sL https://registry.npmjs.org/setprototypeof/-/setprototypeof-1.2.0.tgz | tar -xz && mv package setprototypeof
+curl -sL https://registry.npmjs.org/side-channel/-/side-channel-1.0.4.tgz | tar -xz && mv package side-channel
+curl -sL https://registry.npmjs.org/statuses/-/statuses-2.0.1.tgz | tar -xz && mv package statuses
+curl -sL https://registry.npmjs.org/toidentifier/-/toidentifier-1.0.1.tgz | tar -xz && mv package toidentifier
+curl -sL https://registry.npmjs.org/type-is/-/type-is-1.6.18.tgz | tar -xz && mv package type-is
+curl -sL https://registry.npmjs.org/unpipe/-/unpipe-1.0.0.tgz | tar -xz && mv package unpipe
+curl -sL https://registry.npmjs.org/utils-merge/-/utils-merge-1.0.1.tgz | tar -xz && mv package utils-merge
+curl -sL https://registry.npmjs.org/vary/-/vary-1.1.2.tgz | tar -xz && mv package vary
+curl -sL https://registry.npmjs.org/bytes/-/bytes-3.1.2.tgz | tar -xz && mv package bytes
+curl -sL https://registry.npmjs.org/call-bind/-/call-bind-1.0.2.tgz | tar -xz && mv package call-bind
+curl -sL https://registry.npmjs.org/forwarded/-/forwarded-0.2.0.tgz | tar -xz && mv package forwarded
+curl -sL https://registry.npmjs.org/function-bind/-/function-bind-1.1.1.tgz | tar -xz && mv package function-bind
+curl -sL https://registry.npmjs.org/get-intrinsic/-/get-intrinsic-1.1.3.tgz | tar -xz && mv package get-intrinsic
+curl -sL https://registry.npmjs.org/has/-/has-1.0.3.tgz | tar -xz && mv package has
+curl -sL https://registry.npmjs.org/has-symbols/-/has-symbols-1.0.3.tgz | tar -xz && mv package has-symbols
+curl -sL https://registry.npmjs.org/object-inspect/-/object-inspect-1.12.2.tgz | tar -xz && mv package object-inspect
+curl -sL https://registry.npmjs.org/object-assign/-/object-assign-4.1.1.tgz | tar -xz && mv package object-assign
+
+# Node-fetch dependencies
+curl -sL https://registry.npmjs.org/whatwg-url/-/whatwg-url-5.0.0.tgz | tar -xz && mv package whatwg-url
+curl -sL https://registry.npmjs.org/tr46/-/tr46-0.0.3.tgz | tar -xz && mv package tr46
+curl -sL https://registry.npmjs.org/webidl-conversions/-/webidl-conversions-3.0.1.tgz | tar -xz && mv package webidl-conversions
+
+echo "✅ All dependencies installed!"
